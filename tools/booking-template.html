@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>$title | Lumina Labs</title>
+  <link rel="alternate" hreflang="$other_lang" href="$other_file">
+  <link rel="stylesheet" href="../assets/standalone-course-tokens.css">
+  <link rel="stylesheet" href="../assets/course-actions.css">
+  <link rel="stylesheet" href="../assets/demo.css">
+  <script src="../assets/theme.js" defer></script>
+</head>
+<body class="booking">
+  <a class="skip" href="#main">$skip</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="$demo_index">Lumina Labs</a>
+      <nav class="controls" aria-label="$controls">
+        <a class="lumina-action lumina-action--compact lumina-action--secondary" lang="$other_lang" href="$other_file">$other_label</a>
+        <button class="lumina-action lumina-action--compact lumina-action--secondary" id="theme" type="button" hidden aria-pressed="false">$dark_mode</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero">
+      <h1>$title</h1>
+      <p>$lead</p>
+    </section>
+    <p class="unsupported">$fallback</p>
+    <div class="workbench">
+      <div class="panel">
+        <p>$task</p>
+        <fieldset>
+          <legend>$version</legend>
+          <div class="controls">
+            <label class="choice"><input type="radio" name="version" id="a" checked> A</label>
+            <label class="choice"><input type="radio" name="version" id="b"> B</label>
+          </div>
+        </fieldset>
+        <label class="choice"><input type="checkbox" id="preview"> $preview</label>
+        <label class="choice"><input type="checkbox" id="change"> $change</label>
+      </div>
+      <div class="panel" aria-live="polite" aria-atomic="true">
+        <p class="label"><span class="screen">$screen</span><span class="paper">$paper</span></p>
+        <article>
+          <h2>$library</h2>
+          <p>$booking</p>
+          <p>$date</p>
+          <p>$floor</p>
+          <strong class="room"><span class="first">$first</span><span class="second">$second</span></strong>
+        </article>
+      </div>
+    </div>
+    <details class="next">
+      <summary>$answer</summary>
+      <p>$reason</p>
+      <p>$retry</p>
+      <p>$verify</p>
+      <p>$next</p>
+      <div class="actions"><a class="course-link" href="$course_url">$course</a></div>
+    </details>
+  </main>
+</body>
+</html>

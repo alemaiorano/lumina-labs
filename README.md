@@ -23,7 +23,7 @@ Open a free interactive exercise on the Lumina site. To keep a copy of the files
 
 [Open the exercise index](https://lumytics.com/labs/en/)
 
-[Try the refund exercise](https://lumytics.com/labs/en/refunds/) · [Review missing measurements](https://lumytics.com/labs/en/health/) · [Check an agent’s approval](https://lumytics.com/labs/en/governance/)
+[Try the refund exercise](https://lumytics.com/labs/en/refunds/) · [Review missing measurements](https://lumytics.com/labs/en/health/) · [Check an agent’s approval](https://lumytics.com/labs/en/governance/) · [Compare two booking slips](https://lumytics.com/labs/en/booking-slip/)
 
 ## Choose your course or pack
 

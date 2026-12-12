@@ -1,4 +1,4 @@
-"""Build the bilingual Health and Governing Agent Actions browser exercises."""
+"""Build the bilingual practice exercises and their browser index."""
 import argparse
 import csv
 import html
@@ -17,14 +17,47 @@ INDEX = {
                health_title="Statistics for Health Research", health_copy="Check who is missing before comparing two averages.",
                health_link="Investigate missing measurements",
                gov_title="Governing Agent Actions", gov_copy="Check whether an approval covers a new recipient.",
-               gov_link="Check the approval"),
+               gov_link="Check the approval",
+               slip_title="Experience Quality", slip_copy="Can you find your study room with just a printed booking slip?",
+               slip_link="Compare two booking slips"),
     "pt": dict(title="Exercícios gratuitos no navegador", lead="Tome uma decisão, confira as evidências e leve o exercício com você.",
                eval_title="Avaliações de IA", eval_copy="Confira uma resposta sobre reembolso com a política escrita.",
                eval_link="Teste a resposta de reembolso",
                health_title="Estatística para Pesquisa em Saúde", health_copy="Veja quem ficou de fora antes de comparar duas médias.",
                health_link="Investigue as medidas ausentes",
                gov_title="Governando Ações de Agentes", gov_copy="Confira se a autorização vale para um novo destinatário.",
-               gov_link="Confira a autorização"),
+               gov_link="Confira a autorização",
+               slip_title="Qualidade da Experiência", slip_copy="Você encontraria sua sala de estudo só com o comprovante impresso?",
+               slip_link="Compare dois comprovantes"),
+}
+
+BOOKING = {
+    "pt": dict(
+        title="Qual comprovante você levaria?",
+        lead="Você reservou uma das quatro salas no segundo andar da biblioteca. Lá não há internet. Qual versão permite encontrar a sala só com o papel?",
+        task="Compare A e B. As reservas parecem iguais na tela. Ative a simulação de impressão e alterne entre as versões. O que muda?",
+        version="Versão", preview="Simular impressão", change="Trocar de sala", screen="Na tela",
+        paper="Simulação de impressão", library="Biblioteca Central", booking="Reserva fictícia · K71",
+        date="14 de maio de 2027 · 15h às 16h", floor="Segundo andar", first="Sala Ipê", second="Sala Cedro",
+        answer="Conferir a resposta",
+        reason="B identifica a sala. Em A, uma regra de impressão esconde o nome da sala. O andar e o código K71 não dizem qual das quatro portas escolher.",
+        retry="Selecione B e ative a simulação de impressão. Com “Trocar de sala” marcado, confira se aparece “Sala Cedro”. Desmarque e confira se volta a aparecer “Sala Ipê”. Procurar apenas a palavra “Sala” deixaria passar um nome antigo.",
+        verify="Para testar de verdade, use Imprimir no menu do navegador e confira a prévia de cada versão. Não precisa salvar. Se as duas forem iguais, o teste nesse navegador é inconclusivo.",
+        fallback="Para alternar os comprovantes, abra a página em uma versão recente do navegador.",
+        next="Quer testar outras etapas de uma jornada na web?", course="Conheça o curso de Qualidade da Experiência"),
+    "en": dict(
+        title="Which booking slip would you take?",
+        lead="You booked one of four study rooms on the library’s second floor. There’s no internet there. Which version would let you find the room with just the printed slip?",
+        task="Compare A and B. The bookings look identical on screen. Turn on the print simulation and switch versions. What changes?",
+        version="Version", preview="Simulate printing", change="Change rooms", screen="On screen",
+        paper="Print simulation", library="Central Library", booking="Fictional booking · K71",
+        date="14 May 2027 · 15:00–16:00", floor="Second floor", first="Ipê Room", second="Cedro Room",
+        answer="Check your answer",
+        reason="B identifies the room. In A, a print rule hides the room name. The floor and booking code K71 don’t tell you which of the four doors to choose.",
+        retry="Select B and turn on the print simulation. With “Change rooms” checked, look for “Cedro Room”. Uncheck it and confirm that “Ipê Room” returns. Checking only for “Room” would miss a stale name.",
+        verify="To test the real output, choose Print in your browser menu and preview each version. No need to save. If both previews look the same, the test is inconclusive in that browser.",
+        fallback="To switch between slips, open this page in a recent browser.",
+        next="Want to test other steps in a web journey?", course="Explore the Experience Quality course"),
 }
 
 DEMOS = {
@@ -172,6 +205,12 @@ def render_files():
     yield from render_indexes()
     template = Template((ROOT / "tools" / "practice-template.html").read_text(encoding="utf-8"))
     links = json.loads((ROOT / "catalog" / "links.json").read_text(encoding="utf-8"))
+    booking = Template((ROOT / "tools" / "booking-template.html").read_text(encoding="utf-8"))
+    for locale, common in LANG.items():
+        plain = {**common, **BOOKING[locale], "course_url": links["experience-quality-harness"][locale],
+                 "demo_index": "../pt/demos.html" if locale == "pt" else "../demos.html"}
+        text = booking.substitute({key: html.escape(value) for key, value in plain.items()})
+        yield ROOT / "docs" / "booking" / f"index{common['suffix']}.html", text.encode("utf-8")
     with (ROOT / "samples" / "data" / "missing-measurements.csv").open(encoding="utf-8", newline="") as file:
         rows = list(csv.DictReader(file))
     for demo, (sku, worksheet) in DEMOS.items():

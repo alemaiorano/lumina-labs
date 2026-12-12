@@ -109,3 +109,33 @@ footer { border-top: 1px solid var(--border); padding-block: 1rem; color: var(--
   border-radius: var(--r);
   background: var(--panel);
 }
+.booking article { border-left: 4px solid var(--border-a); padding: 1rem; background: var(--panel2); }
+.booking .room { display: block; padding-top: .65rem; border-top: 1px dashed currentColor; font-size: 1.3rem; }
+.booking summary { cursor: pointer; color: var(--gold); font-weight: 700; min-height: 44px; }
+.booking fieldset { margin: 1rem 0 0; }
+.booking .controls .choice { min-width: 44px; }
+.booking .hero { padding-block: 1.5rem 1rem; }
+.booking .hero h1 { font-size: clamp(2rem, 5vw, 3.6rem); overflow-wrap: anywhere; }
+@media screen and (max-width: 700px) {
+  .booking .panel { padding: .85rem; }
+  .booking .panel p { margin-block: .2rem; }
+  .booking fieldset { display: flex; align-items: center; gap: 1rem; margin: 0; }
+  .booking legend { float: left; margin: 0; }
+}
+.booking .second, .booking .paper { display: none; }
+@supports selector(:has(*)) {
+  .booking .unsupported, .booking:has(#change:checked) .first,
+  .booking:has(#preview:checked) .screen,
+  .booking:has(#preview:checked):has(#a:checked) .room { display: none; }
+  .booking:has(#change:checked) .second, .booking:has(#preview:checked) .paper { display: inline; }
+}
+@supports not selector(:has(*)) {
+  .booking .workbench { display: none; }
+}
+@media print {
+  .booking header, .booking .skip, .booking .hero, .booking .panel:first-child,
+  .booking .label, .booking details, .booking:has(#a:checked) .room { display: none; }
+  .booking, .booking .workbench, .booking article { background: white; color: black; border: 0; }
+  .booking .workbench { grid-template-columns: 1fr; break-inside: avoid; }
+  .booking .panel + .panel { border: 0; }
+}

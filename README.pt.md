@@ -23,7 +23,7 @@ Abra uma demo gratuita no site da Lumina. Se quiser guardar os arquivos, escolha
 
 [Abra o índice de exercícios](https://lumytics.com/labs/)
 
-[Teste a resposta sobre reembolso](https://lumytics.com/labs/reembolso/) · [Investigue as medidas ausentes](https://lumytics.com/labs/saude/) · [Confira a autorização de um agente](https://lumytics.com/labs/governanca/)
+[Teste a resposta sobre reembolso](https://lumytics.com/labs/reembolso/) · [Investigue as medidas ausentes](https://lumytics.com/labs/saude/) · [Confira a autorização de um agente](https://lumytics.com/labs/governanca/) · [Compare dois comprovantes](https://lumytics.com/labs/comprovante/)
 
 ## Escolha seu curso ou pacote
 

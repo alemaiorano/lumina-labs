@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Which booking slip would you take? | Lumina Labs</title>
+  <link rel="alternate" hreflang="pt-BR" href="index.pt.html">
+  <link rel="stylesheet" href="../assets/standalone-course-tokens.css">
+  <link rel="stylesheet" href="../assets/course-actions.css">
+  <link rel="stylesheet" href="../assets/demo.css">
+  <script src="../assets/theme.js" defer></script>
+</head>
+<body class="booking">
+  <a class="skip" href="#main">Skip to the exercise</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="../demos.html">Lumina Labs</a>
+      <nav class="controls" aria-label="Language and appearance">
+        <a class="lumina-action lumina-action--compact lumina-action--secondary" lang="pt-BR" href="index.pt.html">PT-BR</a>
+        <button class="lumina-action lumina-action--compact lumina-action--secondary" id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero">
+      <h1>Which booking slip would you take?</h1>
+      <p>You booked one of four study rooms on the library’s second floor. There’s no internet there. Which version would let you find the room with just the printed slip?</p>
+    </section>
+    <p class="unsupported">To switch between slips, open this page in a recent browser.</p>
+    <div class="workbench">
+      <div class="panel">
+        <p>Compare A and B. The bookings look identical on screen. Turn on the print simulation and switch versions. What changes?</p>
+        <fieldset>
+          <legend>Version</legend>
+          <div class="controls">
+            <label class="choice"><input type="radio" name="version" id="a" checked> A</label>
+            <label class="choice"><input type="radio" name="version" id="b"> B</label>
+          </div>
+        </fieldset>
+        <label class="choice"><input type="checkbox" id="preview"> Simulate printing</label>
+        <label class="choice"><input type="checkbox" id="change"> Change rooms</label>
+      </div>
+      <div class="panel" aria-live="polite" aria-atomic="true">
+        <p class="label"><span class="screen">On screen</span><span class="paper">Print simulation</span></p>
+        <article>
+          <h2>Central Library</h2>
+          <p>Fictional booking · K71</p>
+          <p>14 May 2027 · 15:00–16:00</p>
+          <p>Second floor</p>
+          <strong class="room"><span class="first">Ipê Room</span><span class="second">Cedro Room</span></strong>
+        </article>
+      </div>
+    </div>
+    <details class="next">
+      <summary>Check your answer</summary>
+      <p>B identifies the room. In A, a print rule hides the room name. The floor and booking code K71 don’t tell you which of the four doors to choose.</p>
+      <p>Select B and turn on the print simulation. With “Change rooms” checked, look for “Cedro Room”. Uncheck it and confirm that “Ipê Room” returns. Checking only for “Room” would miss a stale name.</p>
+      <p>To test the real output, choose Print in your browser menu and preview each version. No need to save. If both previews look the same, the test is inconclusive in that browser.</p>
+      <p>Want to test other steps in a web journey?</p>
+      <div class="actions"><a class="course-link" href="https://lumytics.com/courses/experience-quality-harness/">Explore the Experience Quality course</a></div>
+    </details>
+  </main>
+</body>
+</html>
