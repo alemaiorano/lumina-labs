@@ -17,9 +17,11 @@ Block the answer. The policy supports 5 business days. The deadline also starts 
 
 [Reuse the refund test case](samples/refund-test-case.md) · [Free exercises by course](samples/README.md)
 
-## Four tasks for you or your coding agent
+## Five tasks for you or your coding agent
 
 Open the full repository locally. Try asking: “Read AGENTS.md and check which booking slip keeps the right room name. Show your evidence.” To adapt an exercise, try the room rename in the [contributor guide](AGENTS.md). [Task index (JSON)](catalog/skills.json)
+
+[Read a public lesson and apply it to your case](READING.md)
 
 ### Can your agent catch a misleading refund answer?
 
@@ -42,6 +44,12 @@ Ask your coding agent to read `labs/approval-scope/SKILL.md` and compare the int
 Compare the room name on screen and in print simulation. Change rooms and check for an old name. Use a recent browser or a coding agent with a local browser.
 
 [Agent instructions](labs/booking-slip/SKILL.md) · [Compare two booking slips](https://lumytics.com/labs/en/booking-slip/) · [Related course](https://lumytics.com/courses/experience-quality-harness/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-booking-slip-en)
+
+### Does the invoice total match both lines?
+
+Check two amounts and a missing quantity before opening the answer key.
+
+[Agent instructions](labs/invoice-total/SKILL.md) · [Read a public lesson and apply it to your case](READING.md) · [Related course](https://lumytics.com/courses/governed-agent-operations/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-invoice-total-en)
 
 ### Who is missing from the averages?
 

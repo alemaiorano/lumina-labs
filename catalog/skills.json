@@ -15,6 +15,11 @@
     "path": "labs/booking-slip/SKILL.md"
   },
   {
+    "name": "invoice-total",
+    "description": "Check three fictional two-line invoices in cents. Distinguish correct arithmetic, a mismatch and an unverifiable total before considering authorization.",
+    "path": "labs/invoice-total/SKILL.md"
+  },
+  {
     "name": "missing-measurements",
     "description": "Check which participants contributed to two fictional day-30 averages. Calculate missing counts and percentages before interpreting the difference.",
     "path": "labs/missing-measurements/SKILL.md"

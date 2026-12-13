@@ -17,9 +17,11 @@ Bloqueie a resposta. A política sustenta o prazo de 5 dias úteis, que começa 
 
 [Use o modelo de teste de reembolso](samples/refund-test-case.pt.md) · [Exercícios gratuitos por curso](samples/README.pt.md)
 
-## Quatro atividades para você ou seu agente de código
+## Cinco atividades para você ou seu agente de código
 
 Abra o repositório completo localmente e peça ao agente: “Leia AGENTS.md e confira qual comprovante mantém o nome certo da sala. Mostre as evidências.” Para adaptar um exercício, experimente a troca de nome no [guia de contribuição](AGENTS.md). [Índice de atividades (JSON)](catalog/skills.json)
+
+[Leia uma aula pública e aplique o conteúdo ao seu caso](READING.md)
 
 ### Seu agente percebe uma resposta enganosa sobre reembolso?
 
@@ -42,6 +44,12 @@ Peça ao agente de código que leia `labs/approval-scope/SKILL.md` e compare o g
 Compare o nome na tela e na simulação de impressão. Troque de sala e confira se o nome antigo ficou no papel. Use um navegador recente ou um agente com navegador local.
 
 [Instruções para o agente](labs/booking-slip/SKILL.md) · [Compare dois comprovantes](https://lumytics.com/labs/comprovante/) · [Curso relacionado](https://lumytics.com/courses/experience-quality-harness/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-booking-slip-pt)
+
+### O total da fatura bate com as duas linhas?
+
+Confira dois totais e um caso com quantidade ausente antes de abrir o gabarito.
+
+[Instruções para o agente](labs/invoice-total/SKILL.md) · [Leia uma aula pública e aplique o conteúdo ao seu caso](READING.md) · [Curso relacionado](https://lumytics.com/courses/governed-agent-operations/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-invoice-total-pt)
 
 ### Quem ficou de fora das médias?
 

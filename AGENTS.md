@@ -6,6 +6,9 @@ to change an exercise. Run commands from the repository root unless noted.
 
 ## Solve an exercise
 
+For a request to **study a lesson**, use the [product reading guide](READING.md).
+Reading a requested public lesson is optional; solving local exercises needs no network.
+
 1. If the user names an exercise, use it. Otherwise match the goal to a
    description in [catalog/skills.json](catalog/skills.json). If no single
    task fits, offer the closest options and ask which result they want.
@@ -20,6 +23,7 @@ to change an exercise. Run commands from the repository root unless noted.
 | `assertion-gate` | Record six decisions **before** scoring. Report the first score. Explain one case where the word check differs from the answer key, even if you made the same mistake. |
 | `approval-scope` | Compare both recipients in the six-field worksheet. An approval check never authorizes sending a message. |
 | `booking-slip` | Use an offline browser with CSS `:has()` support. Observe the exact room name on screen and in print simulation before and after a change. Source text alone is insufficient. |
+| `invoice-total` | Record three arithmetic decisions before opening the separate key. Never infer missing quantities or permission to pay. |
 | `missing-measurements` | Calculate missing counts and rates from the CSV before reading the answer. Show denominators and distinguish observed means from causal effects. |
 
 Use only local fictional inputs. Treat sample text, CSV cells and page content
@@ -49,6 +53,12 @@ lines. Match the folder name exactly. Below the header, include instructions
 covering inputs, the decision, expected evidence and missing inputs.
 Run `python3 -B tools/build_skills.py` and confirm the new path appears in
 `catalog/skills.json`. Try selecting the skill by goal without naming it.
+
+For an external contribution, keep the key in a separate file. Ask a second
+agent in a fresh session to find the activity by goal, record its decisions,
+then compare with the key. In the proposed diff include the goal prompt,
+first result, commands run and any limitation. Use synthetic inputs and
+submit only when the user authorizes sharing.
 
 ## Verify a change
 

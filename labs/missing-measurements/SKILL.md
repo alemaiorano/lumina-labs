@@ -21,7 +21,8 @@ participant information is needed.
    group, not just the people with observations.
 3. Compare missing percentages in **percentage points** (B minus A). State
    which mean is higher among observed participants. Do not infer a treatment
-   effect or impute outcomes. Ask one question that could explain the different
+   effect or impute outcomes. Different rates indicate a risk of bias; they
+   do not establish its presence, size or direction. Ask one question that could explain the different
    observation rates.
 4. Now check the worksheet, including the suggested answer. Report any mismatch
    rather than changing the input. Finish with two sentences suitable for a
