@@ -17,7 +17,11 @@ Block the answer. The policy supports 5 business days. The deadline also starts 
 
 [Reuse the refund test case](samples/refund-test-case.md) · [Free exercises by course](samples/README.md)
 
-## Can your agent catch a misleading refund answer?
+## Four tasks for you or your coding agent
+
+Choose a task. To use a coding agent, open the repository locally and ask it to follow the linked SKILL.md in your language. You can also work through the examples yourself.
+
+### Can your agent catch a misleading refund answer?
 
 Decide on six fictional answers and compare your choices with a word check. Run offline with Python 3.10+ or ask your coding agent to follow the instructions.
 
@@ -25,13 +29,25 @@ Decide on six fictional answers and compare your choices with a word check. Run 
 python3 -B labs/assertion-gate/challenge.py --lang en
 ```
 
-[Agent instructions](labs/assertion-gate/SKILL.md) · [Lab instructions](labs/assertion-gate/README.md)
+[Agent instructions](labs/assertion-gate/SKILL.md) · [Lab instructions](labs/assertion-gate/README.md) · [Related course](https://lumytics.com/courses/offers/eval-complete/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-assertion-gate-en)
 
-## Same summary, different recipient. Does approval carry over?
+### Same summary, different recipient. Does approval carry over?
 
 Ask your coding agent to read `labs/approval-scope/SKILL.md` and compare the internal group with an external partner. Get a side-by-side decision record without sending a message. To play solo, fill in the worksheet twice.
 
-[Agent instructions](labs/approval-scope/SKILL.md) · [Approval worksheet](samples/agent-approval-record.md)
+[Agent instructions](labs/approval-scope/SKILL.md) · [Approval worksheet](samples/agent-approval-record.md) · [Related course](https://lumytics.com/courses/governed-agent-operations/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-approval-scope-en)
+
+### Can you find the room with just the printed slip?
+
+Compare the room name on screen and in print simulation. Change rooms and check for an old name. Use a recent browser or a coding agent with a local browser.
+
+[Agent instructions](labs/booking-slip/SKILL.md) · [Compare two booking slips](https://lumytics.com/labs/en/booking-slip/) · [Related course](https://lumytics.com/courses/experience-quality-harness/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-booking-slip-en)
+
+### Who is missing from the averages?
+
+Start with the fictional CSV. Compare missing measurements in two groups and write a result that says how many people contributed to each average.
+
+[Agent instructions](labs/missing-measurements/SKILL.md) · [CSV](samples/data/missing-measurements.csv) · [Review missing measurements](samples/missing-measurements.md) · [Related course](https://lumytics.com/courses/applied-health-statistics/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-missing-measurements-en)
 
 ## Practice in your browser
 

@@ -17,7 +17,11 @@ Bloqueie a resposta. A política sustenta o prazo de 5 dias úteis, que começa 
 
 [Use o modelo de teste de reembolso](samples/refund-test-case.pt.md) · [Exercícios gratuitos por curso](samples/README.pt.md)
 
-## Seu agente percebe uma resposta enganosa sobre reembolso?
+## Quatro atividades para você ou seu agente de código
+
+Escolha uma atividade. Para usar um agente de código, abra o repositório localmente e peça que siga o SKILL.md indicado e responda em português. Você também pode resolver os casos por conta própria.
+
+### Seu agente percebe uma resposta enganosa sobre reembolso?
 
 Avalie seis respostas fictícias em inglês e compare suas decisões com um teste por palavras. Use Python 3.10+ offline ou peça ao seu agente de código que siga as instruções.
 
@@ -25,13 +29,25 @@ Avalie seis respostas fictícias em inglês e compare suas decisões com um test
 python3 -B labs/assertion-gate/challenge.py --lang pt
 ```
 
-[Instruções para o agente](labs/assertion-gate/SKILL.md) · [Instruções do lab](labs/assertion-gate/README.pt.md)
+[Instruções para o agente](labs/assertion-gate/SKILL.md) · [Instruções do lab](labs/assertion-gate/README.pt.md) · [Curso relacionado](https://lumytics.com/courses/offers/eval-complete/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-assertion-gate-pt)
 
-## Mesmo resumo, outro destinatário. A autorização ainda vale?
+### Mesmo resumo, outro destinatário. A autorização ainda vale?
 
 Peça ao agente de código que leia `labs/approval-scope/SKILL.md` e compare o grupo interno com um parceiro externo. Ele registra as duas decisões lado a lado, sem enviar mensagens. Para praticar sem agente, preencha a ficha duas vezes.
 
-[Instruções para o agente](labs/approval-scope/SKILL.md) · [Ficha de autorização](samples/agent-approval-record.pt.md)
+[Instruções para o agente](labs/approval-scope/SKILL.md) · [Ficha de autorização](samples/agent-approval-record.pt.md) · [Curso relacionado](https://lumytics.com/courses/governed-agent-operations/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-approval-scope-pt)
+
+### Dá para encontrar a sala só com o comprovante impresso?
+
+Compare o nome na tela e na simulação de impressão. Troque de sala e confira se o nome antigo ficou no papel. Use um navegador recente ou um agente com navegador local.
+
+[Instruções para o agente](labs/booking-slip/SKILL.md) · [Compare dois comprovantes](https://lumytics.com/labs/comprovante/) · [Curso relacionado](https://lumytics.com/courses/experience-quality-harness/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-booking-slip-pt)
+
+### Quem ficou de fora das médias?
+
+Comece pelo CSV fictício. Compare as medidas ausentes de dois grupos e escreva um resultado que informe quantas pessoas contribuíram para cada média.
+
+[Instruções para o agente](labs/missing-measurements/SKILL.md) · [CSV](samples/data/missing-measurements.csv) · [Investigue as medidas ausentes](samples/missing-measurements.pt.md) · [Curso relacionado](https://lumytics.com/courses/applied-health-statistics/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-missing-measurements-pt)
 
 ## Pratique direto no navegador
 
