@@ -19,7 +19,7 @@ Block the answer. The policy supports 5 business days. The deadline also starts 
 
 ## Four tasks for you or your coding agent
 
-Choose a task. To use a coding agent, open the repository locally and ask it to follow the linked SKILL.md in your language. You can also work through the examples yourself.
+Open the full repository locally. Try asking: “Read AGENTS.md and check which booking slip keeps the right room name. Show your evidence.” To adapt an exercise, try the room rename in the [contributor guide](AGENTS.md). [Task index (JSON)](catalog/skills.json)
 
 ### Can your agent catch a misleading refund answer?
 

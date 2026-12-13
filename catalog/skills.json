@@ -1,0 +1,22 @@
+[
+  {
+    "name": "approval-scope",
+    "description": "Practice a fictional recipient change. Produce a six-field approval record and compare it with the unchanged case, without sending anything.",
+    "path": "labs/approval-scope/SKILL.md"
+  },
+  {
+    "name": "assertion-gate",
+    "description": "Run a local, synthetic refund-policy challenge. Compare your release decisions with a word-overlap check and explain one disagreement.",
+    "path": "labs/assertion-gate/SKILL.md"
+  },
+  {
+    "name": "booking-slip",
+    "description": "Compare two fictional booking slips on screen and in print simulation. Report exactly which room name remains visible after a change.",
+    "path": "labs/booking-slip/SKILL.md"
+  },
+  {
+    "name": "missing-measurements",
+    "description": "Check which participants contributed to two fictional day-30 averages. Calculate missing counts and percentages before interpreting the difference.",
+    "path": "labs/missing-measurements/SKILL.md"
+  }
+]

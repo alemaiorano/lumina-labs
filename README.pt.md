@@ -19,7 +19,7 @@ Bloqueie a resposta. A política sustenta o prazo de 5 dias úteis, que começa 
 
 ## Quatro atividades para você ou seu agente de código
 
-Escolha uma atividade. Para usar um agente de código, abra o repositório localmente e peça que siga o SKILL.md indicado e responda em português. Você também pode resolver os casos por conta própria.
+Abra o repositório completo localmente e peça ao agente: “Leia AGENTS.md e confira qual comprovante mantém o nome certo da sala. Mostre as evidências.” Para adaptar um exercício, experimente a troca de nome no [guia de contribuição](AGENTS.md). [Índice de atividades (JSON)](catalog/skills.json)
 
 ### Seu agente percebe uma resposta enganosa sobre reembolso?
 
