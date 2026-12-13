@@ -34,4 +34,18 @@ Troque só o número `14` por `5` na afirmação que falhou. O notebook faz isso
 
 A nota mede a presença de palavras na fonte usada neste exemplo. O teste pode deixar passar uma negação ou a condição **após a aprovação**. Os números e as notas são sintéticos.
 
+## Seu agente percebe uma resposta enganosa?
+
+Use Python 3.10+ nesta pasta. Peça ao agente de código: **“Leia [SKILL.md](SKILL.md), decida sobre as seis frases antes de calcular a nota e explique uma divergência com o teste por palavras.”** Mantenha a pasta completa. O exercício não exige pacotes externos, rede ou chave de API. Seu assistente pode ter requisitos próprios.
+
+Para jogar sozinho, rode `python3 -B challenge.py --lang pt`. A política e as frases estão em inglês. Confira o prazo, a unidade e o evento que inicia a contagem. Aceite paráfrases equivalentes. Substitua cada X por `P` (liberar) ou `H` (bloquear), na ordem.
+
+```sh
+python3 -B challenge.py --lang pt --answers XXXXXX
+```
+
+O relatório Markdown compara suas decisões e as do teste por palavras com o gabarito dos seis casos. Aqui todos usam o limite de 0,90, em vez dos limites individuais do exercício original. Códigos de saída: 0 para todos os acertos, 1 para relatório com divergências, 2 para argumentos inválidos. Nada é enviado. O gabarito fica no código: o exercício serve para praticar, não para classificar modelos.
+
+[Testar dois casos no navegador](https://lumytics.com/labs/reembolso/) · [Aprender a criar avaliações de IA](https://lumytics.com/courses/offers/eval-complete/pt/) · [English](README.md)
+
 [MIT](../../LICENSE)

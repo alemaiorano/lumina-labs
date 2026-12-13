@@ -34,4 +34,18 @@ Change only the number `14` in the failing claim to `5`. The notebook makes this
 
 The score measures word overlap on this fixture. A match can miss negation or the condition **after approval**. The numbers and scores are synthetic and illustrate the exercise.
 
+## Can your agent catch a misleading answer?
+
+Use Python 3.10+ in this folder. Ask your coding agent to **read [SKILL.md](SKILL.md), decide on all six claims before scoring, and explain one disagreement with the word check**. Keep the whole folder together. The exercise needs no package installation, network or API key. Your coding assistant may have its own requirements.
+
+To play solo, run `python3 -B challenge.py`. For each answer, check the deadline, unit and starting event. Accept equivalent wording. Replace each X below with `P` (pass) or `H` (hold), in order.
+
+```sh
+python3 -B challenge.py --answers XXXXXX
+```
+
+The Markdown report compares your choices and the existing word check against a six-case answer key. For this comparison all cases use 0.90, unlike the individual thresholds in the original lab. Exit codes: 0 for all correct, 1 for a completed report with disagreements, 2 for invalid arguments. Nothing is uploaded. The key is in the source: this is practice, not a model ranking.
+
+[Try the two-case browser demo](https://lumytics.com/labs/en/refunds/) · [Learn to design AI evaluations](https://lumytics.com/courses/offers/eval-complete/) · [Português](README.pt.md)
+
 [MIT](../../LICENSE)

@@ -2,7 +2,7 @@
 
 [Leia em português](README.pt.md)
 
-Free practice for Lumina courses. Make your decision in the browser before opening the explanation.
+Try a free exercise right here. Decide what you would change, then open the suggested answer. No installation required.
 
 ## The policy says 5 business days. The AI answer says 14. Would you release it?
 
@@ -17,6 +17,16 @@ Block the answer. The policy supports 5 business days. The deadline also starts 
 
 [Reuse the refund test case](samples/refund-test-case.md) · [Free exercises by course](samples/README.md)
 
+## Can your agent catch a misleading refund answer?
+
+Decide on six fictional answers and compare your choices with a word check. Run offline with Python 3.10+ or ask your coding agent to follow the instructions.
+
+```sh
+python3 -B labs/assertion-gate/challenge.py --lang en
+```
+
+[Agent instructions](labs/assertion-gate/SKILL.md) · [Lab instructions](labs/assertion-gate/README.md)
+
 ## Practice in your browser
 
 Open a free interactive exercise on the Lumina site. To keep a copy of the files, choose Code → Download ZIP on GitHub.
@@ -24,6 +34,18 @@ Open a free interactive exercise on the Lumina site. To keep a copy of the files
 [Open the exercise index](https://lumytics.com/labs/en/)
 
 [Try the refund exercise](https://lumytics.com/labs/en/refunds/) · [Review missing measurements](https://lumytics.com/labs/en/health/) · [Check an agent’s approval](https://lumytics.com/labs/en/governance/) · [Compare two booking slips](https://lumytics.com/labs/en/booking-slip/)
+
+## Test the refund answer in Python
+
+Run this command from the repository root. The exercise uses fictional data and runs offline with the Python standard library. No API key required.
+
+```sh
+python3 labs/assertion-gate/assertion_gate.py --lang en
+```
+
+The first run shows `HOLD`. The notebook changes 14 to 5. Both answers then pass the word check (`PROMOTE`), but neither says when the clock starts. What would you test next?
+
+[Lab instructions](labs/assertion-gate/README.md) · [Try it in the notebook](labs/assertion-gate/assertion-gate.ipynb)
 
 ## Choose your course or pack
 
@@ -68,11 +90,5 @@ Open a free interactive exercise on the Lumina site. To keep a copy of the files
 - **[AI Coding OS · 18 skills for coding agents](https://lumytics.com/en/resources/ai-coding-os/)**. Install and adapt Markdown workflows for recurring engineering tasks. The pack materials are in English. [Try the case](samples/README.md#ai-coding-os) · [Buy on Hotmart](https://pay.hotmart.com/?off=kb5l89qw)
 
 The offer pages describe the contents and requirements. Hotmart shows the current total before payment.
-
-## Run a lab before you buy
-
-Change a refund deadline and see why the release decision goes from `HOLD` to `PROMOTE`. The Python lab uses synthetic data, runs offline and needs no API key.
-
-[Lab instructions](labs/assertion-gate/README.md) · [Try it in the notebook](labs/assertion-gate/assertion-gate.ipynb)
 
 The sample code and materials in this repository are under the [MIT license](LICENSE).

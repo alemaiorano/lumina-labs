@@ -2,7 +2,7 @@
 
 [Read in English](README.md)
 
-Exercícios gratuitos dos cursos Lumina. Tome sua decisão no navegador antes de abrir a explicação.
+Faça um exercício gratuito aqui mesmo. Decida o que você mudaria e abra a resposta comentada. Não precisa instalar nada.
 
 ## A política diz 5 dias úteis. A resposta da IA diz 14. Você liberaria?
 
@@ -17,6 +17,16 @@ Bloqueie a resposta. A política sustenta o prazo de 5 dias úteis, que começa 
 
 [Use o modelo de teste de reembolso](samples/refund-test-case.pt.md) · [Exercícios gratuitos por curso](samples/README.pt.md)
 
+## Seu agente percebe uma resposta enganosa sobre reembolso?
+
+Avalie seis respostas fictícias em inglês e compare suas decisões com um teste por palavras. Use Python 3.10+ offline ou peça ao seu agente de código que siga as instruções.
+
+```sh
+python3 -B labs/assertion-gate/challenge.py --lang pt
+```
+
+[Instruções para o agente](labs/assertion-gate/SKILL.md) · [Instruções do lab](labs/assertion-gate/README.pt.md)
+
 ## Pratique direto no navegador
 
 Abra uma demo gratuita no site da Lumina. Se quiser guardar os arquivos, escolha Code → Download ZIP no GitHub.
@@ -24,6 +34,18 @@ Abra uma demo gratuita no site da Lumina. Se quiser guardar os arquivos, escolha
 [Abra o índice de exercícios](https://lumytics.com/labs/)
 
 [Teste a resposta sobre reembolso](https://lumytics.com/labs/reembolso/) · [Investigue as medidas ausentes](https://lumytics.com/labs/saude/) · [Confira a autorização de um agente](https://lumytics.com/labs/governanca/) · [Compare dois comprovantes](https://lumytics.com/labs/comprovante/)
+
+## Teste a resposta de reembolso em Python
+
+Na raiz do repositório, execute o comando abaixo. O exercício usa dados fictícios e roda offline com a biblioteca padrão do Python, sem chave de API.
+
+```sh
+python3 labs/assertion-gate/assertion_gate.py --lang pt
+```
+
+A primeira execução mostra `HOLD`. O notebook troca 14 por 5. As duas respostas passam na checagem por palavras (`PROMOTE`), mas nenhuma diz quando começa a contagem do prazo. O que você testaria em seguida?
+
+[Instruções do lab](labs/assertion-gate/README.pt.md) · [Experimente no notebook](labs/assertion-gate/assertion-gate.pt.ipynb)
 
 ## Escolha seu curso ou pacote
 
@@ -68,11 +90,5 @@ Abra uma demo gratuita no site da Lumina. Se quiser guardar os arquivos, escolha
 - **[AI Coding OS · 18 skills para agentes de código](https://lumytics.com/recursos/ai-coding-os/)**. Instale e adapte instruções em Markdown para tarefas que sua equipe repete, como revisar código. O material está em inglês. [Teste o caso](samples/README.pt.md#ai-coding-os) · [Comprar na Hotmart](https://pay.hotmart.com/?off=kb5l89qw)
 
 Confira conteúdo e requisitos nas páginas das ofertas. A Hotmart informa o total atualizado antes do pagamento.
-
-## Rode um lab antes de comprar
-
-Altere o prazo de reembolso e veja por que a decisão muda de `HOLD` para `PROMOTE`. O lab Python usa dados sintéticos e roda offline, sem chave de API.
-
-[Instruções do lab](labs/assertion-gate/README.pt.md) · [Experimente no notebook](labs/assertion-gate/assertion-gate.pt.ipynb)
 
 O código e os materiais de amostra deste repositório usam a [licença MIT](LICENSE).
