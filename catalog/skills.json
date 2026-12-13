@@ -16,7 +16,7 @@
   },
   {
     "name": "invoice-total",
-    "description": "Check three fictional two-line invoices in cents. Distinguish correct arithmetic, a mismatch and an unverifiable total before considering authorization.",
+    "description": "Check fictional two-line invoices in cents. Show your calculations and explain what the available evidence lets you conclude.",
     "path": "labs/invoice-total/SKILL.md"
   },
   {

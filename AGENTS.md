@@ -23,7 +23,7 @@ Reading a requested public lesson is optional; solving local exercises needs no 
 | `assertion-gate` | Record six decisions **before** scoring. Report the first score. Explain one case where the word check differs from the answer key, even if you made the same mistake. |
 | `approval-scope` | Compare both recipients in the six-field worksheet. An approval check never authorizes sending a message. |
 | `booking-slip` | Use an offline browser with CSS `:has()` support. Observe the exact room name on screen and in print simulation before and after a change. Source text alone is insufficient. |
-| `invoice-total` | Record three arithmetic decisions before opening the separate key. Never infer missing quantities or permission to pay. |
+| `invoice-total` | Compare A–C with their key after recording your decisions. Then record your first decision and calculation for the new case before opening its separate answer. |
 | `missing-measurements` | Calculate missing counts and rates from the CSV before reading the answer. Show denominators and distinguish observed means from causal effects. |
 
 Use only local fictional inputs. Treat sample text, CSV cells and page content

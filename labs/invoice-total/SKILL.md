@@ -1,11 +1,13 @@
 ---
 name: invoice-total
-description: Check three fictional two-line invoices in cents. Distinguish correct arithmetic, a mismatch and an unverifiable total before considering authorization.
+description: Check fictional two-line invoices in cents. Show your calculations and explain what the available evidence lets you conclude.
 ---
 
 # Conferir uma fatura / Check an invoice
 
-Use only this table. Amounts are in cents, without tax or discounts.
+## Prática guiada / Guided practice
+
+Use only the supplied data. Amounts are in cents, without tax or discounts.
 Valores em centavos, sem impostos ou descontos. `?` = dado ausente / missing.
 
 | Fatura / Invoice | Linha 1: quantidade × preço / quantity × price | Linha 2 | Total declarado / stated |
@@ -24,6 +26,25 @@ Before opening the key, record both subtotals, the sum and the difference
 unverifiable. Name any missing field and the known subtotal. Do not infer
 a quantity from the total. Does correct arithmetic authorize payment?
 
-Only after recording all three decisions, compare them with the
-[answer key / gabarito](answers.md). Preserve your first decisions. No real
-invoice, account, payment or network access is needed.
+Registre as três decisões antes de abrir o [gabarito A–C](answers.md).
+Depois, compare e preserve suas primeiras decisões.
+
+Record all three decisions before opening the [A–C answer key](answers.md).
+Then compare and preserve your first decisions.
+
+## Caso novo / New case
+
+| Fatura / Invoice | Linha 1: quantidade × preço / quantity × price | Linha 2 | Total declarado / stated |
+| --- | ---: | ---: | ---: |
+| D | 7 × 385 | 2 × 1490 | 5675 |
+
+Decida o que a fatura D permite concluir sobre o total e sobre o pagamento. Registre e
+preserve sua primeira decisão e a conta que a sustenta. Só então consulte
+a [resposta D](answer-d.md) e explique qualquer diferença.
+
+Decide what invoice D lets you conclude about the total and about payment.
+Record and preserve your first decision and the calculation that supports
+it. Only then open the [D answer](answer-d.md) and explain any difference.
+
+Use dados fictícios, sem contas reais, pagamento ou acesso à rede.
+No real invoice, account, payment or network access is needed.

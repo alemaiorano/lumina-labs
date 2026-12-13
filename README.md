@@ -47,7 +47,7 @@ Compare the room name on screen and in print simulation. Change rooms and check 
 
 ### Does the invoice total match both lines?
 
-Check two amounts and a missing quantity before opening the answer key.
+Check three invoices, compare with the answer key, then decide on a new invoice on your own.
 
 [Agent instructions](labs/invoice-total/SKILL.md) · [Read a public lesson and apply it to your case](READING.md) · [Related course](https://lumytics.com/courses/governed-agent-operations/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-invoice-total-en)
 

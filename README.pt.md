@@ -47,7 +47,7 @@ Compare o nome na tela e na simulação de impressão. Troque de sala e confira 
 
 ### O total da fatura bate com as duas linhas?
 
-Confira dois totais e um caso com quantidade ausente antes de abrir o gabarito.
+Confira três faturas, compare com o gabarito e então decida por conta própria sobre uma nova fatura.
 
 [Instruções para o agente](labs/invoice-total/SKILL.md) · [Leia uma aula pública e aplique o conteúdo ao seu caso](READING.md) · [Curso relacionado](https://lumytics.com/courses/governed-agent-operations/pt/?utm_source=lumina-labs&utm_medium=referral&utm_campaign=agent-practice&utm_content=github-invoice-total-pt)
 
