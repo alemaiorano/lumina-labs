@@ -60,6 +60,11 @@ then compare with the key. In the proposed diff include the goal prompt,
 first result, commands run and any limitation. Use synthetic inputs and
 submit only when the user authorizes sharing.
 
+A local skill can be indexed without a course link. For inclusion in the
+official collection, maintainers review the exercise, select a relevant
+course and add its resources to both distributions and both README languages.
+The local index check alone does not approve publication.
+
 ## Verify a change
 
 Run these read-only checks after regeneration:
