@@ -38,7 +38,7 @@ The score measures word overlap on this fixture. A match can miss negation or th
 
 The challenge uses the original `samples/claims.jsonl`. If you edited it, keep your work and run the challenge in a fresh copy of the lab.
 
-Use Python 3.10+ in this folder. Ask your coding agent to **read [SKILL.md](SKILL.md), decide on all six claims before scoring, and explain one disagreement with the word check**. Keep the whole folder together. The exercise needs no package installation, network or API key. Your coding assistant may have its own requirements.
+Use Python 3.10+ in this folder. Ask your coding agent to **read [SKILL.md](SKILL.md), decide on all six claims before scoring, and explain one case where the word check disagrees with the answer key**. Keep the whole folder together. The exercise needs no package installation, network or API key. Your coding assistant may have its own requirements.
 
 To play solo, run `python3 -B challenge.py`. For each answer, check the deadline, unit and starting event. Accept equivalent wording. Replace each X below with `P` (pass) or `H` (hold), in order.
 

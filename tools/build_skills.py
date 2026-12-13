@@ -13,12 +13,15 @@ def render(root):
         relative = path.relative_to(root).as_posix()
         if path.resolve() != path or not path.is_file():
             raise ValueError(f"Expected a regular local file: {relative}")
+        text = path.read_text(encoding="utf-8")
         header = re.match(
             r"---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: ([^\n]+)\n---\n",
-            path.read_text(encoding="utf-8"),
+            text,
         )
         if not header or header[1] != path.parent.name or not header[2].strip():
             raise ValueError(f"Check name and description: {relative}")
+        if not text[header.end():].strip():
+            raise ValueError(f"Add instructions below the header: {relative}")
         entries.append({"name": header[1], "description": header[2].strip(), "path": relative})
     if not entries:
         raise ValueError("No local skills found.")

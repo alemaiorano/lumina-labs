@@ -6,7 +6,7 @@
   },
   {
     "name": "assertion-gate",
-    "description": "Run a local, synthetic refund-policy challenge. Compare your release decisions with a word-overlap check and explain one disagreement.",
+    "description": "Run a local, synthetic refund-policy challenge. Compare your decisions and a word-overlap check with the answer key.",
     "path": "labs/assertion-gate/SKILL.md"
   },
   {

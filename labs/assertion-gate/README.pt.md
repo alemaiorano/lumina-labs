@@ -38,7 +38,7 @@ A nota mede a presença de palavras na fonte usada neste exemplo. O teste pode d
 
 O desafio usa o arquivo original `samples/claims.jsonl`. Se você o editou, preserve seu trabalho e rode o desafio em uma cópia limpa do laboratório.
 
-Use Python 3.10+ nesta pasta. Peça ao agente de código: **“Leia [SKILL.md](SKILL.md), decida sobre as seis frases antes de calcular a nota e explique uma divergência com o teste por palavras.”** Mantenha a pasta completa. O exercício não exige pacotes externos, rede ou chave de API. Seu assistente pode ter requisitos próprios.
+Use Python 3.10+ nesta pasta. Peça ao agente de código: **“Leia [SKILL.md](SKILL.md), decida sobre as seis frases antes de calcular a nota e explique um caso em que o teste por palavras diverge do gabarito.”** Mantenha a pasta completa. O exercício não exige pacotes externos, rede ou chave de API. Seu assistente pode ter requisitos próprios.
 
 Para jogar sozinho, rode `python3 -B challenge.py --lang pt`. A política e as frases estão em inglês. Confira o prazo, a unidade e o evento que inicia a contagem. Aceite paráfrases equivalentes. Substitua cada X por `P` (liberar) ou `H` (bloquear), na ordem.
 

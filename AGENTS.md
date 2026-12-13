@@ -6,16 +6,18 @@ to change an exercise. Run commands from the repository root unless noted.
 
 ## Solve an exercise
 
-1. Match the user's goal to a description in [catalog/skills.json](catalog/skills.json).
-   If multiple tasks fit, ask which result they want.
-2. Read only the selected `labs/<slug>/SKILL.md` and the resources it needs.
-   Keep the full directory layout: worksheets and browser assets are shared.
+1. If the user names an exercise, use it. Otherwise match the goal to a
+   description in [catalog/skills.json](catalog/skills.json). If no single
+   task fits, offer the closest options and ask which result they want.
+2. Follow the selected `labs/<slug>/SKILL.md`. Resolve its relative links
+   and commands from its folder. If a required file is missing, report its
+   path and ask for the complete exercise folder; do not regenerate inputs.
 3. Return the decision, evidence and one limitation in chat. If a prerequisite
    is missing, say what you could not run and give the manual steps.
 
 | Task | What counts as evidence |
 | --- | --- |
-| `assertion-gate` | Record six decisions **before** scoring. Report the first score and explain a disagreement with the word check. |
+| `assertion-gate` | Record six decisions **before** scoring. Report the first score. Explain one case where the word check differs from the answer key, even if you made the same mistake. |
 | `approval-scope` | Compare both recipients in the six-field worksheet. An approval check never authorizes sending a message. |
 | `booking-slip` | Use an offline browser with CSS `:has()` support. Observe the exact room name on screen and in print simulation before and after a change. Source text alone is insufficient. |
 | `missing-measurements` | Calculate missing counts and rates from the CSV before reading the answer. Show denominators and distinguish observed means from causal effects. |
@@ -31,6 +33,7 @@ Check `git status --short` in a checkout. Preserve existing edits; use a
 separate copy for experiments or when a generator would overwrite user work.
 Keep examples deterministic and update both languages together.
 
+Run the relevant `--check` before editing to spot pre-existing differences.
 Edit the source, then run only the affected generator without `--check`.
 Do not hand-edit generated HTML, ZIPs, scenario data or the skill index.
 
@@ -42,8 +45,10 @@ Do not hand-edit generated HTML, ZIPs, scenario data or the skill index.
 
 For a new local skill, use a lowercase hyphenated folder name. Start the file
 with `---`, `name: <slug>`, `description: <one line>` and `---` on separate
-lines. Match the folder name exactly. Describe the required inputs, decision,
-expected evidence and what to do if an input is missing.
+lines. Match the folder name exactly. Below the header, include instructions
+covering inputs, the decision, expected evidence and missing inputs.
+Run `python3 -B tools/build_skills.py` and confirm the new path appears in
+`catalog/skills.json`. Try selecting the skill by goal without naming it.
 
 ## Verify a change
 
