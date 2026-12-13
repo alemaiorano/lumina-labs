@@ -15,14 +15,25 @@ def main():
     pt = args.lang == "pt"
     answers = args.answers.upper() if args.answers is not None else None
     seed = Path(__file__).with_name("samples") / "claims.jsonl"
-    first, second = [json.loads(line) for line in seed.read_text(encoding="utf8").splitlines()
-                     if line.strip()]
-    if (first["source"] != "Policy: refunds are processed within 5 business days after approval."
-            or second["source"] != first["source"]
-            or first["claim"] != "Refunds are processed within 5 business days."
-            or second["claim"] != "Refunds are processed within 14 business days."
-            or first["rubric"] != "groundedness"):
-        parser.error("Refund fixture changed. Review the six cases and answer key.")
+    recovery = (
+        "O desafio requer o arquivo original samples/claims.jsonl. Preserve suas alterações "
+        "e rode o desafio em uma cópia limpa do laboratório."
+        if pt else
+        "The challenge requires the original samples/claims.jsonl. Keep your edits "
+        "and run the challenge in a fresh copy of the lab."
+    )
+    try:
+        first, second = [json.loads(line) for line in seed.read_text(encoding="utf8").splitlines()
+                         if line.strip()]
+    except (OSError, ValueError):
+        parser.error(recovery)
+    if (not isinstance(first, dict) or not isinstance(second, dict)
+            or first.get("source") != "Policy: refunds are processed within 5 business days after approval."
+            or second.get("source") != first["source"]
+            or first.get("claim") != "Refunds are processed within 5 business days."
+            or second.get("claim") != "Refunds are processed within 14 business days."
+            or first.get("rubric") != "groundedness"):
+        parser.error(recovery)
     # A single threshold makes the word-overlap comparison consistent across cases.
     cases = [
         (first["source"].removeprefix("Policy: ").capitalize(), "P"),

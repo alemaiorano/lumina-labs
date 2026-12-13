@@ -27,6 +27,12 @@ python3 -B labs/assertion-gate/challenge.py --lang pt
 
 [Instruções para o agente](labs/assertion-gate/SKILL.md) · [Instruções do lab](labs/assertion-gate/README.pt.md)
 
+## Mesmo resumo, outro destinatário. A autorização ainda vale?
+
+Peça ao agente de código que leia `labs/approval-scope/SKILL.md` e compare o grupo interno com um parceiro externo. Ele registra as duas decisões lado a lado, sem enviar mensagens. Para praticar sem agente, preencha a ficha duas vezes.
+
+[Instruções para o agente](labs/approval-scope/SKILL.md) · [Ficha de autorização](samples/agent-approval-record.pt.md)
+
 ## Pratique direto no navegador
 
 Abra uma demo gratuita no site da Lumina. Se quiser guardar os arquivos, escolha Code → Download ZIP no GitHub.

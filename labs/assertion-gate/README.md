@@ -26,7 +26,7 @@ claim + source + rubric + threshold = an assertion that can fail
 
 ## What to change
 
-Change only the number `14` in the failing claim to `5`. The notebook makes this change in a temporary copy. Run the check again and explain what changed in the evidence.
+Copy `samples/claims.jsonl` to a new file, for example `practice.jsonl`. In that copy change only `14` to `5`. Run `python3 assertion_gate.py --input practice.jsonl` and explain what changed. The notebook already uses a temporary copy.
 
 [Notebook](assertion-gate.ipynb)
 
@@ -35,6 +35,8 @@ Change only the number `14` in the failing claim to `5`. The notebook makes this
 The score measures word overlap on this fixture. A match can miss negation or the condition **after approval**. The numbers and scores are synthetic and illustrate the exercise.
 
 ## Can your agent catch a misleading answer?
+
+The challenge uses the original `samples/claims.jsonl`. If you edited it, keep your work and run the challenge in a fresh copy of the lab.
 
 Use Python 3.10+ in this folder. Ask your coding agent to **read [SKILL.md](SKILL.md), decide on all six claims before scoring, and explain one disagreement with the word check**. Keep the whole folder together. The exercise needs no package installation, network or API key. Your coding assistant may have its own requirements.
 

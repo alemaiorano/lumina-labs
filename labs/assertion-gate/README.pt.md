@@ -26,7 +26,7 @@ afirmação + fonte + rubrica + limite = uma asserção que pode falhar
 
 ## O que mudar
 
-Troque só o número `14` por `5` na afirmação que falhou. O notebook faz isso em uma cópia temporária. Rode a checagem novamente e explique o que mudou na evidência.
+Copie `samples/claims.jsonl` para um arquivo novo, por exemplo `pratica.jsonl`. Nessa cópia, troque só `14` por `5`. Rode `python3 assertion_gate.py --lang pt --input pratica.jsonl` e explique o que mudou na evidência. O notebook já usa uma cópia temporária.
 
 [Notebook](assertion-gate.pt.ipynb)
 
@@ -35,6 +35,8 @@ Troque só o número `14` por `5` na afirmação que falhou. O notebook faz isso
 A nota mede a presença de palavras na fonte usada neste exemplo. O teste pode deixar passar uma negação ou a condição **após a aprovação**. Os números e as notas são sintéticos.
 
 ## Seu agente percebe uma resposta enganosa?
+
+O desafio usa o arquivo original `samples/claims.jsonl`. Se você o editou, preserve seu trabalho e rode o desafio em uma cópia limpa do laboratório.
 
 Use Python 3.10+ nesta pasta. Peça ao agente de código: **“Leia [SKILL.md](SKILL.md), decida sobre as seis frases antes de calcular a nota e explique uma divergência com o teste por palavras.”** Mantenha a pasta completa. O exercício não exige pacotes externos, rede ou chave de API. Seu assistente pode ter requisitos próprios.
 

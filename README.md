@@ -27,6 +27,12 @@ python3 -B labs/assertion-gate/challenge.py --lang en
 
 [Agent instructions](labs/assertion-gate/SKILL.md) · [Lab instructions](labs/assertion-gate/README.md)
 
+## Same summary, different recipient. Does approval carry over?
+
+Ask your coding agent to read `labs/approval-scope/SKILL.md` and compare the internal group with an external partner. Get a side-by-side decision record without sending a message. To play solo, fill in the worksheet twice.
+
+[Agent instructions](labs/approval-scope/SKILL.md) · [Approval worksheet](samples/agent-approval-record.md)
+
 ## Practice in your browser
 
 Open a free interactive exercise on the Lumina site. To keep a copy of the files, choose Code → Download ZIP on GitHub.
