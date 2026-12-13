@@ -36,6 +36,7 @@ a { color: var(--gold); text-underline-offset: .2em; }
 .lumina-action.lumina-action:focus-visible { outline-color: var(--focus); }
 [hidden] { display: none !important; }
 .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+main.wrap { overflow-wrap: anywhere; }
 .skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem; background: var(--panel); transform: translateY(-150%); }
 .skip:focus { transform: translateY(0); }
 header { border-bottom: 1px solid var(--border); }
